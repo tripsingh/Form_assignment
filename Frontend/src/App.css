@@ -1,0 +1,133 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+/* Background */
+body {
+  background: #eefbfc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Container */
+.form-wrapper {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+/* Form Container */
+.form-container {
+  max-width: 650px;
+  margin: 50px auto;
+}
+
+/* Card Styling */
+.custom-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+/* Header Accent Bar */
+.form-header-bar {
+  height: 8px;
+  background: linear-gradient(to right, #6fdde0, #4cced1);
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.section-title {
+  font-weight: 600;
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.text-muted-small {
+  font-size: 13px;
+  color: #777;
+}
+
+/* =========================
+   QUESTION CARD
+========================= */
+
+.question-card {
+  border: 1px solid #b2ebf2;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  transition: 0.2s;
+}
+
+.question-card:hover {
+  border-color: #6fdde0;
+  box-shadow: 0 4px 12px rgba(111, 221, 224, 0.25);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-soft-primary {
+  background-color: #6fdde0;
+  border: none;
+  color: #ffffff;
+}
+
+.btn-soft-primary:hover {
+  background-color: #4cced1;
+}
+
+.btn-soft-success {
+  background-color: #6fdde0;
+  border: none;
+  color: #ffffff;
+}
+
+.btn-soft-success:hover {
+  background-color: #4cced1;
+}
+
+/* Delete button (admin) */
+.btn-danger {
+  background-color: #ff6b6b;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #ff5252;
+}
+
+/* =========================
+   ADMIN LOGIN (NEW)
+========================= */
+
+.admin-login-btn {
+  background-color: #6fdde0;
+  color: #000;
+  border: none;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.admin-login-btn:hover {
+  background-color: #4cced1;
+  color: #000;
+}
+
+/* Inputs (clean admin feel) */
+.form-control:focus {
+  border-color: #6fdde0;
+  box-shadow: 0 0 0 0.2rem rgba(111, 221, 224, 0.25);
+}
+
+.form-select:focus {
+  border-color: #6fdde0;
+  box-shadow: 0 0 0 0.2rem rgba(111, 221, 224, 0.25);
+}
