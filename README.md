@@ -16,6 +16,7 @@ II. Admin Panel:
 3. Delete unwanted responses
 
 III. Tech Stack:
-1. Frontend: React.js (Functional Components + Hooks)
+1. Frontend: React.js
 2. Styling: Custom CSS + Bootstrap classes
 3. Database: MongoDB
+4. Backend: Spring Boot
